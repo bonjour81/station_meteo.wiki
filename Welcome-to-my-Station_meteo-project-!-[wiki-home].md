@@ -21,8 +21,8 @@ Sensors:
 ## 1.Architecture
 ![bloc diagram](http://www.meteosaintsulpice.fr/mqtt/mqtt_weewx.svg)
 
-## 2.Outside Temperature, Humidity and Rain gauge area.
-A single ESP8266 will manage the 3 measurements
+## 2.Outside Temperature, Humidity, UV and Rain gauge area.
+A single ESP8266  manage the 3 measurements
 [[Temperature Humidity Rain sensors|Temperature---Humidity---Rain-sensors]]  
 
 ## 3.Wind area (speed & direction)
