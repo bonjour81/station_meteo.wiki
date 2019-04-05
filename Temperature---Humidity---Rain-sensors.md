@@ -15,7 +15,7 @@ D0 (GPIO16) has to be connected to RST to use the energy saving 'deepsleep' mode
 The rain gauge is a [[Davis 7852M|Davis-7852M-tipping-bucket-rain-gauge]]
 The tipping counter is a PCF8583 RTC IC from NXP.  
 It can be used as a counter by removing the crystal and use crystal pin as counter input.  
-[Arduino library exists to read and clear the counter](https://bitbucket.org/xoseperez/pcf8583).  
+[A great Arduino library exists to read and clear the counter](https://bitbucket.org/xoseperez/pcf8583).  
 
 Connexion of the rain gauge to PCF8583 and ESP8266:  
   
