@@ -30,6 +30,17 @@ You may adapt the path to your system.
 
 ![40pin header](http://www.meteosaintsulpice.fr/mqtt/orange-pi-plus-5.png)
 
+### 5. MQTT output
+
+The script will read pressure and temperature from the sensor MS5611.
+barometer value is calculated based on pressure and known altitude of the sensor.
+
+The values will be publised on MQTT:
+`weewx/barometer`
+`weewx/pressure`
+`weewx/inTemp`
+
+take care that temperature value may higher than expected if your sensor is mounted to close to the orangepi.
 
 ### Links
 
