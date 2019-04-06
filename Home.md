@@ -12,7 +12,7 @@ Sensors:
 
 1. [[HDC1080/HDC1010: Outside Temperature Humidity sensor|HDC1080-HDC1010:-Outside-Temperature-Humidity-sensor]]
 
-2. [[MS5611 Barometer|MS5611 Barometer]]  
+2. [[MS5611 Barometer|MS5611-Barometer-by-MQTT-on-OrangePi]]  
 
 3. [[Inspeed Vector anemometer|Inspeed Vector anemometer]]  
 
