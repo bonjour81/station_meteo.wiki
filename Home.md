@@ -20,7 +20,9 @@ A single ESP8266  manage the 4 measurements
 ### 2.2 Wind (speed & direction)
 
 ## 3. Sensors manages by OrangePi
+
 ###3.1 Barometer / in Temp
+
 ###3.2 Xiaomi inside Temperature/Humidity sensor
 
 ## 4. Direct links
