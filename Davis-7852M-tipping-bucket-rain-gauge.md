@@ -14,5 +14,5 @@ As tipping bucket switch is done by ILS, if connected to an hardware counter, a 
 ### Links:
 [PCF8583 datasheet](www.nxp.com/documents/data_sheet/PCF8583.pdf)  
 [How to use PCF8583 as event counter](http://tinkerman.cat/counting-events-with-arduino-and-pcf8583/)  
-[arduino library from Xose Pérez](https://bitbucket.org/xoseperez/pcf8583/src) 
+[Arduino library from Xose Pérez](https://bitbucket.org/xoseperez/pcf8583/src)   
 [Howto Hardware debouncer for tipping bucket signal](http://www.wetter-garching.de/howto.html)
