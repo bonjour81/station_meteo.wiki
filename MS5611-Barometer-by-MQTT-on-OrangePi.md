@@ -40,7 +40,8 @@ The values will be publised on MQTT:
 `weewx/pressure`
 `weewx/inTemp`
 
-take care that temperature value may higher than expected if your sensor is mounted to close to the orangepi.
+If needed, you can adapt the topics directly in at the end of the python code.  
+Take care that temperature value may higher than expected if your sensor is mounted to close to the orangepi.
 
 ### Links
 
