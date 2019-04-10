@@ -24,6 +24,25 @@ You may adapt the path to your system.
 
 ## 3. Connexion to OrangePi
 
+You can check the connexion with `i2cdetect`  (Use at you own risks:bangbang:)  
+
+`$ sudo i2cdetect 0`
+`WARNING! This program can confuse your I2C bus, cause data loss and worse!`
+`I will probe file /dev/i2c-0.`
+`I will probe address range 0x03-0x77.`
+`Continue? [Y/n]`
+        `0 1 2 3 4 5 6 7 8 9 a b c d e f`
+`00: -- -- -- -- -- -- -- -- -- -- -- -- --`
+`10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+`20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+`30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+`40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+`50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+`60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+`70: -- -- -- -- -- -- -- 77`
+
+@77 is the MS5611  
+
 ![orangepi_ms5611](http://www.meteosaintsulpice.fr/mqtt/orangepi_ms5611.svg)
 
 ## 4. OrangePi 40pin header pinout
@@ -47,9 +66,8 @@ Take care that temperature value may higher than expected if your sensor is moun
 
 My original setup on OrangePi was using kernel 3.4.xxx from Armbian (ubuntu)  
 To use a BLE dongle, I had to upgrade to last kernel (4.4.xxx). The upgrade is easy to do using armbian-config tool.  
-After the upgrade I had to modify the `/boot/armbianEnv.txt` by adding `overlay=sun8i-h3-i2c0`  
+After the upgrade I had to modify the `/boot/armbianEnv.txt` by adding `overlay=sun8i-h3-i2c0` to get access to I2C. 
 Please do those modification under your full responsability.   
-
 
 ### Links
 
