@@ -19,14 +19,17 @@ A single ESP8266  manage the 4 measurements
 
 ### 2.2 Wind (speed & direction)
 
+The wind speed sensor is based on a [[Inspeed Vector anemometer|Inspeed Vector anemometer]].
+The [[Wind direction sensor|Wind direction sensor]] is custom made.
+
 ## 3. Sensors manages by OrangePi
 
-###3.1 Barometer / in Temp
+### 3.1 Barometer / in Temp
 
-The barometer is built with a MS5611 directly connected to the OrangePi
+The barometer is built with a [[MS5611|MS5611-Barometer-by-MQTT-on-OrangePi]] directly connected to the OrangePi
 ![bloc diagram](https://github.com/bonjour81/station_meteo/blob/master/assets/station_meteo3.svg)
 
-###3.2 Xiaomi inside Temperature/Humidity sensor
+### 3.2 Xiaomi inside Temperature/Humidity sensor
 
 Using a bluetooth BLE USB dongle, it is possible also to use a Xiaomi T/H sensor
 ![THsensor](https://github.com/bonjour81/station_meteo/blob/master/assets/THsensor.png)
@@ -36,13 +39,7 @@ Sensors:
 
 1. [[HDC1080/HDC1010: Outside Temperature Humidity sensor|HDC1080-HDC1010:-Outside-Temperature-Humidity-sensor]]
 
-2. [[MS5611 Barometer|MS5611-Barometer-by-MQTT-on-OrangePi]]  
-
-3. [[Inspeed Vector anemometer|Inspeed Vector anemometer]]  
-
-4. [[Wind direction sensor|Wind direction sensor]]  
-
-5. [[Davis 7852M tipping bucket rain gauge|Davis 7852M tipping bucket rain gauge]]  
+2. [[Davis 7852M tipping bucket rain gauge|Davis 7852M tipping bucket rain gauge]]  
 
 
 ## 4.Links
