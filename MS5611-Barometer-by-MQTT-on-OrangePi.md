@@ -1,11 +1,11 @@
 Barometer is using MS5611 for superior accuracy compared to common sensors (BMP280...)
 
-### 1. Technical summary
+## 1. Technical summary
 Interface: I²C  
 Voltage range: 1.8-3.6V  
 Total Error Band, no autozero, at 25°C, 700..1100 mbar: **±1.5mBar**  
 
-### 2. Important information  
+## 2. Important information  
 :bangbang: Note the sensor give the absolute pressure measurement at your location.  
 Usual pressure used for weather information is normalized at sea level. 
 Then, the measurement has to be compensated with altitude to be used for weather information. :bangbang: 
@@ -22,15 +22,15 @@ add this in /etc/crontab :
 `*/5 * *   *   *   your_user_name  /home/username/ms5611`  
 You may adapt the path to your system.  
 
-### 3. Connexion to OrangePi
+## 3. Connexion to OrangePi
 
 ![orangepi_ms5611](http://www.meteosaintsulpice.fr/mqtt/orangepi_ms5611.svg)
 
-### 4. OrangePi 40pin header pinout
+## 4. OrangePi 40pin header pinout
 
 ![40pin header](http://www.meteosaintsulpice.fr/mqtt/orange-pi-plus-5.png)
 
-### 5. MQTT output
+## 5. MQTT output
 
 The script will read pressure and temperature from the sensor MS5611.
 barometer value is calculated based on pressure and known altitude of the sensor.
@@ -42,6 +42,14 @@ The values will be publised on MQTT:
 
 If needed, you can adapt the topics directly in at the end of the python code.  
 Take care that temperature value may higher than expected if your sensor is mounted to close to the orangepi.
+
+## 6. OrangePi & Kernel 4.x
+
+My original setup on OrangePi was using kernel 3.4.xxx from Armbian (ubuntu)  
+To use a BLE dongle, I had to upgrade to last kernel (4.4.xxx). The upgrade is easy to do using armbian-config tool.  
+After the upgrade I had to modify the `/boot/armbianEnv.txt` by adding `overlay=sun8i-h3-i2c0`  
+Please do those modification under your full responsability.   
+
 
 ### Links
 
