@@ -15,9 +15,13 @@ Sensors are connected directly to the orange pi (barometer) or to the wifi netwo
 A single ESP8266  manage the 4 measurements
 ![bloc diagram](https://github.com/bonjour81/station_meteo/blob/master/assets/station_meteo2.svg)
 
-[[Temperature Humidity Rain sensors|Temperature---Humidity---Rain-sensors]]  
+[[Check the dedicated wiki page for more details|Temperature---Humidity---Rain-sensors]]  
 
 ### 2.2 Wind (speed & direction)
+
+## 3. Sensors manages by OrangePi
+###3.1 Barometer / in Temp
+###3.2 Xiaomi inside Temperature/Humidity sensor
 
 ## 4. Direct links
 Sensors:
@@ -35,5 +39,4 @@ Sensors:
 
 ## 4.Links
 
-1. [weeWX](http://www.weewx.com/)
-2. [HMC5883 Compass (optionnal for automatic calibration of wind direction ?)](https://github.com/jarzebski/Arduino-HMC5883L/blob/master/HMC5883L_compensation_MPU6050/HMC5883L_compensation_MPU6050.ino)
+1. [HMC5883 Compass (optionnal for automatic calibration of wind direction ?)](https://github.com/jarzebski/Arduino-HMC5883L/blob/master/HMC5883L_compensation_MPU6050/HMC5883L_compensation_MPU6050.ino)
