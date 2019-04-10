@@ -2,7 +2,7 @@
 
 This is a home made weather station based on MQTT (IoT transmission protocol) using ESP8266, ESP32 hardware, various sensors and a [WeeWX](http://weewx.com/) to take care of the database and report generation.
 
-[WeeWX](http://weewx.com/) and MQTT server ([mosquitto](https://mosquitto.org/)) are setup on an [orange pi](http://www.orangepi.com) PC PLUS (low cost raspberry pi-like)
+[WeeWX](http://weewx.com/) and MQTT server ([mosquitto](https://mosquitto.org/)) are setup on an [Orange Pi](http://www.orangepi.com) PC PLUS (low cost raspberry pi-like)
 
 Sensors are connected directly to the orange pi (barometer) or to the wifi network using very low cost ESP8266 boards.
 
@@ -19,7 +19,7 @@ A single ESP8266  manage the 4 measurements
 
 ### 2.2 Wind (speed & direction)
 
-The wind speed sensor is based on a [[Inspeed Vector anemometer|Inspeed Vector anemometer]].
+The wind speed sensor is based on a [[Inspeed Vector anemometer|Inspeed Vector anemometer]].  
 The [[Wind direction sensor|Wind direction sensor]] is custom made.
 
 ## 3. Sensors manages by OrangePi
