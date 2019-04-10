@@ -12,7 +12,7 @@ Then, the measurement has to be compensated with altitude to be used for weather
 
 A simple formula is to add 1mbar / 8.36meter then barometer(mbar) = pressure(mbar) + altitude(meter) / 8.36(mbar) 
 
-A simple python script is available here https://github.com/bonjour81/ESP8266-MQTT-WEEWX/blob/master/orangepi/ms5611  
+A simple python script is available here https://github.com/bonjour81/station_meteo/tree/master/sensors/MQTT_Barometer  
 
 This script can be added in crontab for regular measurement.
 example:
