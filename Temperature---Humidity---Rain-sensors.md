@@ -44,9 +44,9 @@ It is not really necessary, but I have added a couple of INA219 to monitor batte
 Those modules mesures both voltage and current.  
 
 ### Datasheets
-[PCF8583 Counter](http://www.nxp.com/documents/data_sheet/PCF8583.pdf)  
+[PCF8583 counter](http://www.nxp.com/documents/data_sheet/PCF8583.pdf)  
 [HDC1010 T/H sensor](http://www.ti.com/lit/ds/symlink/hdc1010.pdf)
-
+[INA219 current/voltage sensor](http://www.ti.com/product/INA219)
 
 
 ### Links
