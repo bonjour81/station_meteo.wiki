@@ -27,7 +27,7 @@ The [[Wind direction sensor|Wind direction sensor]] is custom made.
 ### 3.1 Barometer / in Temp
 
 The barometer is built with a [[MS5611|MS5611-Barometer-by-MQTT-on-OrangePi]] directly connected to the OrangePi
-![bloc diagram](https://github.com/bonjour81/station_meteo/blob/master/assets/station_meteo3.svg)
+![bloc diagram](https://github.com/bonjour81/station_meteo/blob/master/assets/station_meteo3.svg)  
 [[Check the dedicated wiki page for more details|MS5611-Barometer-by-MQTT-on-OrangePi]]   
 
 ### 3.2 Xiaomi inside Temperature/Humidity sensor
