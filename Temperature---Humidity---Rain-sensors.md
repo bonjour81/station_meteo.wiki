@@ -3,6 +3,7 @@ Temperature, Humidity & Rain are handled by a single ESP8266, supplied by Li-ion
 ### 1.Architecture
 ![TH rain bloc diagram](http://www.meteosaintsulpice.fr/mqtt/TH_rain_sensor.svg)
 
+The code for this sensor is available here: https://github.com/bonjour81/station_meteo/tree/master/sensors/MQTT_TH_UV_rain
 
 ### 2.ESP8266
 
