@@ -22,6 +22,9 @@ add this in /etc/crontab :
 `*/5 * *   *   *   your_user_name  /home/username/ms5611`  
 You may adapt the path to your system.  
 
+If not already installer, the [pahot-mqtt](https://pypi.org/project/paho-mqtt/) python library will be needed. Install it with:  
+`pip install paho-mqtt`  
+
 ## 3. Connexion to OrangePi
 
 You can check the connexion with `i2cdetect`  (Use at you own risks:bangbang:)  
