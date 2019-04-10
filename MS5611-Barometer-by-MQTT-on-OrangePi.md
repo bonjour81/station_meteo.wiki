@@ -41,7 +41,7 @@ Continue? [Y/n]
 60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
 70: -- -- -- -- -- -- -- 77
 ```
-@77 is the MS5611  
+@77 is I2C address of the MS5611  
 
 ![orangepi_ms5611](http://www.meteosaintsulpice.fr/mqtt/orangepi_ms5611.svg)
 
