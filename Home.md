@@ -21,7 +21,7 @@ Sensors:
 5. [[Davis 7852M tipping bucket rain gauge|Davis 7852M tipping bucket rain gauge]]  
 
 ## 1.Architecture
-![bloc diagram](http://www.meteosaintsulpice.fr/mqtt/mqtt_weewx.svg)
+![bloc diagram](https://github.com/bonjour81/station_meteo/blob/master/assets/station_meteo.svg)
 
 ## 2.Outside Temperature, Humidity, UV and Rain gauge area.
 A single ESP8266  manage the 3 measurements
