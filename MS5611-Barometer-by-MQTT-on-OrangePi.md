@@ -26,20 +26,20 @@ You may adapt the path to your system.
 
 You can check the connexion with `i2cdetect`  (Use at you own risks:bangbang:)  
 
-`$ sudo i2cdetect 0`
-`WARNING! This program can confuse your I2C bus, cause data loss and worse!`
-`I will probe file /dev/i2c-0.`
-`I will probe address range 0x03-0x77.`
-`Continue? [Y/n]`
-        `0 1 2 3 4 5 6 7 8 9 a b c d e f`
-`00: -- -- -- -- -- -- -- -- -- -- -- -- --`
-`10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-`20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-`30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-`40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-`50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-`60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-`70: -- -- -- -- -- -- -- 77`
+`$ sudo i2cdetect 0`  
+`WARNING! This program can confuse your I2C bus, cause data loss and worse!`  
+`I will probe file /dev/i2c-0.`  
+`I will probe address range 0x03-0x77.`  
+`Continue? [Y/n]`  
+        `0 1 2 3 4 5 6 7 8 9 a b c d e f`  
+`00: -- -- -- -- -- -- -- -- -- -- -- -- --`  
+`10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`  
+`20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`  
+`30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`  
+`40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`  
+`50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`  
+`60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`  
+`70: -- -- -- -- -- -- -- 77`  
 
 @77 is the MS5611  
 
