@@ -23,7 +23,13 @@ A single ESP8266  manage the 4 measurements
 
 ###3.1 Barometer / in Temp
 
+The barometer is built with a MS5611 directly connected to the OrangePi
+![bloc diagram](https://github.com/bonjour81/station_meteo/blob/master/assets/station_meteo3.svg)
+
 ###3.2 Xiaomi inside Temperature/Humidity sensor
+
+Using a bluetooth BLE USB dongle, it is possible also to use a Xiaomi T/H sensor
+![THsensor](https://github.com/bonjour81/station_meteo/blob/master/assets/THsensor.png)
 
 ## 4. Direct links
 Sensors:
