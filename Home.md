@@ -1,13 +1,21 @@
 # Welcome to my Station_meteo project !
 
-This project use MQTT (IoT transmission protocol) to get and transmit sensors data to weeWX.
-weeWX will take care of the database and report generation.
+This is a home made weather station based on MQTT (IoT transmission protocol) using ESP8266, ESP32 hardware, various sensors and a [WeeWX](http://weewx.com/) to take care of the database and report generation.
 
-weeWX and MQTT server ([mosquitto](https://mosquitto.org/)) are setup on an [orange pi](www.orangepi.com) PC PLUS (low cost raspberry pi-like)
+[WeeWX](http://weewx.com/) and MQTT server ([mosquitto](https://mosquitto.org/)) are setup on an [orange pi](www.orangepi.com) PC PLUS (low cost raspberry pi-like)
 
-Sensors are connected to the orange pi (barometer) or to the wifi network using very low cost ESP8266 boards.
+Sensors are connected directly to the orange pi (barometer) or to the wifi network using very low cost ESP8266 boards.
 
+## 1.Architecture
+![bloc diagram](https://github.com/bonjour81/station_meteo/blob/master/assets/station_meteo.svg)
 
+## 2.Outside Temperature, Humidity, UV and Rain gauge area.
+A single ESP8266  manage the 3 measurements
+[[Temperature Humidity Rain sensors|Temperature---Humidity---Rain-sensors]]  
+
+## 3.Wind area (speed & direction)
+
+## 4. Direct links
 Sensors:
 
 1. [[HDC1080/HDC1010: Outside Temperature Humidity sensor|HDC1080-HDC1010:-Outside-Temperature-Humidity-sensor]]
@@ -20,14 +28,6 @@ Sensors:
 
 5. [[Davis 7852M tipping bucket rain gauge|Davis 7852M tipping bucket rain gauge]]  
 
-## 1.Architecture
-![bloc diagram](https://github.com/bonjour81/station_meteo/blob/master/assets/station_meteo.svg)
-
-## 2.Outside Temperature, Humidity, UV and Rain gauge area.
-A single ESP8266  manage the 3 measurements
-[[Temperature Humidity Rain sensors|Temperature---Humidity---Rain-sensors]]  
-
-## 3.Wind area (speed & direction)
 
 ## 4.Links
 
