@@ -50,8 +50,8 @@ At each wake-up, the ESP8266 will check for new firmware at a specified location
 To update your software, proceed the following:
 
 - For you first flashing, you will have to proceed by USB.
-Check fwImageURL & fwVersionURL and update with a network location you like.
-Don't forger to update FW_VERSION too.  Your ESP8266 is ready for OTA.
+Check fwImageURL & fwVersionURL in source file and update with a network location you like.
+Don't forget to update FW_VERSION too.  Your ESP8266 is ready for OTA.
 - For OTA: put your now firmware.bin at the location you specified in fwImageURL
 Create or modify a text file matching the URL you defined in fwVersionURL.
 This file is basically a txt file with a single line which is the version number.
