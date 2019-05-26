@@ -7,13 +7,13 @@ This is a home made weather station based on MQTT (IoT transmission protocol) us
 Sensors are connected directly to the orange pi (barometer) or to the wifi network using very low cost ESP8266 boards.
 
 ## 1. Core architecture
-![bloc diagram](meteomonclar.free.fr/svg/station_meteo/station_meteo.svg)
+![bloc diagram](http://meteomonclar.free.fr/svg/station_meteo/station_meteo.svg)
 
 ## 2.Wifi sensors
 
 ### 2.1 Outside Temperature, Humidity, UV and Rain gauge.
 A single ESP8266  manage the 4 measurements
-![bloc diagram](https://github.com/bonjour81/station_meteo/blob/master/assets/station_meteo2.svg)
+![bloc diagram](http://meteomonclar.free.fr/svg/station_meteo/station_meteo2.svg)
 
 [[Check the dedicated wiki page for more details|Temperature---Humidity---Rain-sensors]]  
 
